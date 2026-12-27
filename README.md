@@ -65,7 +65,7 @@ This will automatically start a local server and open `http://localhost:8000` in
 
 ---
 
-## How to Customize Your Content
+## How you can customize your content(if you make this as a base for your personal website)
 
 All personal content is centralized in **`assets/js/content.js`**. 
 
