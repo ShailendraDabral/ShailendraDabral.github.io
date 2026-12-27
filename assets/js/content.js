@@ -12,7 +12,7 @@ const ACADEMIC_PROFILE = {
   name: "Shailendra Dabral",
   initials: "SD",
   role: "MS Research student in Astronomy Astrophysics and Space Engineering",
-  affiliation: "S.A.R Lab(Satellite and Ariel Remote Sensing), Indian Institute of Technology Indore",
+  affiliation: "S.A.R Lab(Satellite and Aerial Remote Sensing), Indian Institute of Technology Indore",
   affiliationUrl: "https://iiti.ac.in",
   status: "Freelancer",
   avatar: "assets/img/avatar-placeholder.svg",
@@ -114,7 +114,7 @@ const ACADEMIC_PROFILE = {
       tagLabel: "Under Review",
       content: "Title of the Paper: <em>Amortised Chaotic System Identification and State Reconstruction via Physics-Informed Diffusion with Dormand-Prince Integration</em>."
     }
-   
+
   ],
 
   // ---------------- Publications & Preprints ----------------
@@ -133,7 +133,7 @@ const ACADEMIC_PROFILE = {
         doi: "https://doi.org/10.1109/LGRS.2026.3728830",
         pdf: "#",
         arxiv: "#",
-        code: "#"
+        code: "https://github.com/ShailendraDabral/Remote-Sensing/tree/main/GeoHAM"
       },
       // TODO: replace with your paper's real abstract text.
       abstract: "GeoHam is a geometric-regularization framework inspired by Hamiltonian mechanics for remote-sensing change detection (CD). It replaces conventional feature subtraction with multiscale Störmer–Verlet symplectic integration applied to learned feature dynamics. Unlike physics-informed neural networks (PINNs) that enforce PDE residuals from physical laws, GeoHam exploits the mathematical structure of Hamiltonian mechanics as an inductive bias on bitemporal feature trajectories: the symplectic two-form is preserved at every leapfrog step, acting as a geometric regularizer that keeps distinct temporal states distinguishable. Three feature pyramid network (FPN) levels ( 64×64 , 32×32 , 16×16 ) share a single integrator projected to a common 64-D space; a raw absolute-difference skip at 128×128 preserves boundary detail. Integration steps per scale are selected by Bayesian hyperparameter optimization. GeoHam achieves F1 of 91.20%, 95.89%, and 79.56% on LEVIR-CD, CDD, and CLCD, respectively, with only 7.53M parameters and 4.72 GFLOPs, 5.3× fewer GFLOPs than StarCD-Net without any transformer, state-space model, or cross-attention block.",
@@ -193,10 +193,10 @@ const ACADEMIC_PROFILE = {
       },
       abstract: "#",
       bibtex: `#`
-  
-    }*/ 
-    
-    
+
+    }*/
+
+
     /* ------------------- end of sample entries ------------------- */
   ],
 
@@ -234,7 +234,7 @@ const ACADEMIC_PROFILE = {
       period: "2024 — 2026",
       degree: "MS-Research in Space Science and Engineering",
       org: "Indian Institute of Technology Indore",
-      desc: "Thesis: <em>Advance techniques in Remote Sensing Change Detection (Developed Model for benchmarking in domain of Change Detection and also worked on developing Multiple Hybrid machine learning models for infrastructure monitoring)</em>.<br>Advisor: Associate Prof. Unmesh Khati."
+      desc: "Thesis: <em>Advanced techniques in Remote Sensing Change Detection (Developed Model for benchmarking in domain of Change Detection and also worked on developing Multiple Hybrid machine learning models for infrastructure monitoring)</em>.<br>Advisor: Associate Prof. Unmesh Khati."
     },
     {
       period: "2018 - 2020",
